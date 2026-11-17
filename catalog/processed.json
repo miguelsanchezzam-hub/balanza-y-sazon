@@ -1,1 +1,8 @@
-{ "processed": [] }
+{
+  "processed": [
+    { "issue": 1, "decision": "rechazada", "motivo": "Repetido: 'Chorizo de cerdo (crudo)' (id chorizo) ya está en el catálogo." },
+    { "issue": 2, "decision": "rechazada", "motivo": "Duplicado del #4 (sin 'serv': las cantidades para 3 personas se leerían como una sola porción) y depende de 'Chile guajillo', rechazado." },
+    { "issue": 3, "decision": "parcial", "motivo": "Comino agregado (corregido: pasillo 3→4, paquete 500 g→50 g a $40; cifras = USDA cumin seed 375 kcal). Chorizo repetido (id chorizo). Chile guajillo rechazado: 4p+4c+9g = 429 kcal vs 319 declaradas (+34 %), grasa 17 g sospechosa (parece copiada de pimienta de cayena) y pasillo 2 incorrecto; reenviar con valores de la etiqueta." },
+    { "issue": 4, "decision": "rechazada", "motivo": "Depende de 'Chile guajillo' (rechazado); además sin instrucciones ('how' vacío) y sin tortilla, base de unas enchiladas. Reenviar con guajillo de etiqueta, pasos y tortilla." }
+  ]
+}
